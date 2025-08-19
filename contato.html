@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contato.css">
+    <title>Veludo & Madeira - Contato</title>
+</head>
+<body>
+     <header>
+            <div class="container header-container">
+                <img src="poltrona.png"  class="CadeiraLOGO">
+                <div class="textoVeludoeMadeira"><img src="VM.png" ></div>   
+                <a href="index.html" class="btnINICIO">Inicio</a>
+                <a href="quemSomos.html" class="btnQSOMOS">Nossa História</a>
+                <a href="produto.html" class="btnPRODUTOS">Produtos</a>
+                <a href="cadastro.html" class="btnCADASTRO">Cadstre-se</a>
+                <a href="contato.html" class="btnCONTATO">Entre em contato</a>
+                <a href="pedido.html" class="btnPEDIDOS">Pedidos</a>
+            </div>
+        </header>
+
+    <!-- Conteúdo Principal -->
+    <div class="container">
+        <div class="form-container">
+            <h2>Fale Conosco</h2>
+            <form action="#" method="post">
+                <label for="name">Nome Completo *</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Telefone</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="subject">Assunto *</label>
+                <select id="subject" name="subject" required>
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="duvida">Dúvida sobre produtos</option>
+                    <option value="pedido">Status de pedido</option>
+                    <option value="personalizado">Móveis sob medida</option>
+                    <option value="outro">Outro assunto</option>
+                </select>
+
+                <label for="message">Mensagem *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </div>
+
+        <!-- Informações de Contato -->
+        <div class="contact-info">
+            <h3>Informações de Contato</h3>
+            <p><strong>Endereço:</strong> Rua das Madeiras, 123, Bairro Veludo, São Paulo - SP</p>
+            <p><strong>Telefones:</strong> (11) 9999-9999 | (11) 8888-8888</p>
+            <p><strong>E-mail:</strong> contato@veludoemadeira.com.br</p>
+            <p><strong>Horário de Atendimento:</strong> Segunda a Sexta: 9h às 18h | Sábado: 9h às 13h</p>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 Veludo & Madeira. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,337 @@
+     body {
+            background-color: var(--bege);
+            color: var(--marrom-escuro);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://placehold.co/1920x1080?text=Veludo+Madeira');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+            background-color: rgba(245, 241, 231, 0.9);
+        }
+
+  :root {
+            --bege: #F5F1E7;
+            --terracota: rgba(209, 111, 76, 1);
+            --caramelo: #D4A59A;
+            --verde-oliva: #7A6F58;
+            --marrom-escuro: #3D3B30;
+            --marrom-claro: #B7B7A4;
+        }
+
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .logo-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--verde-oliva);
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+
+        .slogan {
+            color: var(--marrom-escuro);
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        h1 {
+            color: var(--verde-oliva);
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--marrom-escuro);
+            font-weight: 500;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--marrom-claro);
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s;
+            background-color: var(--bege);
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--terracota);
+            box-shadow: 0 0 0 3px rgba(209, 111, 76, 1);
+        }
+
+        .password-container {
+            position: relative;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: var(--verde-oliva);
+        }
+
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(209, 111, 76, 1);
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--marrom-escuro);
+        }
+
+        .login-link a {
+            color: var(--terracota);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+       
+
+        /* Efeitos visuais */
+        .form-group input:valid:not(:placeholder-shown) {
+            border-color: var(--verde-oliva);
+        }
+
+        .form-group input:invalid:not(:placeholder-shown) {
+            border-color: #ff6b6b;
+        }
+        /* RESET E ESTILOS GERAIS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: var(--bege);
+            color: var(--marrom-escuro);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* HEADER E NAVEGAÇÃO */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 15px rgba(61, 59, 48, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 2rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--verde-oliva);
+        }
+
+        .logo span {
+            color: var(--terracota);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            font-weight: 500;
+            color: var(--marrom-escuro);
+            padding: 0.5rem 0;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--terracota);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--terracota);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        nav ul li .active {
+            color: var(--terracota);
+        }
+
+        nav ul li .active::after {
+            width: 100%;
+        }
+
+        /* CONTAINER PRINCIPAL */
+        .main-container {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+            min-height: calc(100vh - 200px);
+        }
+
+        /* FORMULÁRIO DE CADASTRO */
+        .form-container {
+            background-color: white;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(61, 59, 48, 0.1);
+        }
+
+        .form-title {
+            color: var(--verde-oliva);
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--marrom-escuro);
+        }
+
+        input, select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--marrom-claro);
+            border-radius: 8px;
+            font-size: 1rem;
+            background-color: var(--bege);
+            transition: all 0.3s ease;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--terracota);
+            box-shadow: 0 0 0 3px rgba(209, 111, 76, 0.2);
+        }
+
+        .show-password {
+            display: flex;
+            align-items: center;
+            margin-top: 0.5rem;
+        }
+
+        .show-password input {
+            width: auto;
+            margin-right: 0.5rem;
+        }
+
+        .show-password label {
+            margin-bottom: 0;
+            font-weight: 400;
+        }
+
+        button {
+            width: 100%;
+            padding: 0.8rem;
+            background: linear-gradient(to right, var(--terracota), var(--verde-oliva));
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-top: 1rem;
+        }
+
+.btnINICIO{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: -7px;
+    margin-left: 8%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color:rgba(122, 140, 110, 1); 
+    text-decoration: none;
+   position: relative;
+}
+.btnINICIO:hover{
+    color: rgba(209, 111, 76, 1);
+    transition: 0.5s;
+}
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(122, 140, 110, 1); 
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--marrom-escuro);
+        }
+
+        .login-link a {
+            color: var(--terracota);
+            font-weight: 500;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }

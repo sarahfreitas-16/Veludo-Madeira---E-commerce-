@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="pedido.css">
+    <title>Meus Pedidos - Veludo & Madeira</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+   <header>
+            <div class="container header-container">
+                <img src="poltrona.png"  class="CadeiraLOGO">
+                <div class="textoVeludoeMadeira"><img src="VM.png" ></div>   
+                <a href="index.html" class="btnINICIO">Inicio</a>
+                <a href="quemSomos.html" class="btnQSOMOS">Nossa História</a>
+                <a href="produto.html" class="btnPRODUTOS">Produtos</a>
+                <a href="cadastro.html" class="btnCADASTRO">Cadstre-se</a>
+                <a href="contato.html" class="btnCONTATO">Entre em contato</a>
+                <a href="pedido.html" class="btnPEDIDOS">Pedidos</a>
+            </div>
+        </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content">
+        <h1 class="page-title">Meus Pedidos</h1>
+
+        <!-- LISTA DE PEDIDOS -->
+        <div class="orders-list">
+            <!-- PEDIDO 1 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <div>
+                        <span class="order-number">Pedido #VM-2023-001</span>
+                        <span class="order-status">Entregue</span>
+                    </div>
+                    <div class="order-date">Realizado em: 15/03/2023</div>
+                </div>
+
+                <table class="order-items">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <img src="https://placehold.co/200x200?text=Mesa+Rústica" alt="Mesa de jantar rústica em madeira maciça" class="product-image">
+                                    <div>
+                                        <div class="product-name">Mesa de Jantar Rústica</div>
+                                        <div class="product-category">Móveis Rústicos</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 1.200,00</td>
+                            <td>1</td>
+                            <td>R$ 1.200,00</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <img src="https://placehold.co/200x200?text=Cadeira+Rústica" alt="Cadeira rústica em madeira com encosto alto" class="product-image">
+                                    <div>
+                                        <div class="product-name">Cadeira Rústica</div>
+                                        <div class="product-category">Móveis Rústicos</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 400,00</td>
+                            <td>4</td>
+                            <td>R$ 1.600,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="order-total">Total: R$ 2.800,00</div>
+            </div>
+
+            <!-- PEDIDO 2 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <div>
+                        <span class="order-number">Pedido #VM-2023-002</span>
+                        <span class="order-status" style="background-color: #f0ad4e;">Em Transporte</span>
+                    </div>
+                    <div class="order-date">Realizado em: 10/03/2023</div>
+                </div>
+
+                <table class="order-items">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <img src="https://placehold.co/200x200?text=Sofá+Moderno" alt="Sofá moderno em tecido cinza com estrutura em madeira" class="product-image">
+                                    <div>
+                                        <div class="product-name">Sofá Moderno</div>
+                                        <div class="product-category">Móveis Modernos</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 3.200,00</td>
+                            <td>1</td>
+                            <td>R$ 3.200,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="order-total">Total: R$ 3.200,00</div>
+            </div>
+
+            <!-- PEDIDO 3 -->
+            <div class="order-card">
+                <div class="order-header">
+                    <div>
+                        <span class="order-number">Pedido #VM-2023-003</span>
+                        <span class="order-status" style="background-color: #5bc0de;">Processando</span>
+                    </div>
+                    <div class="order-date">Realizado em: 05/03/2023</div>
+                </div>
+
+                <table class="order-items">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <img src="https://placehold.co/200x200?text=Escrivaninha" alt="Escrivaninha moderna em madeira clara" class="product-image">
+                                    <div>
+                                        <div class="product-name">Escrivaninha Moderna</div>
+                                        <div class="product-category">Móveis Modernos</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 850,00</td>
+                            <td>1</td>
+                            <td>R$ 850,00</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <img src="https://placehold.co/200x200?text=Cadeira+Escritório" alt="Cadeira de escritório ergonômica" class="product-image">
+                                    <div>
+                                        <div class="product-name">Cadeira de Escritório</div>
+                                        <div class="product-category">Móveis Modernos</div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>R$ 600,00</td>
+                            <td>1</td>
+                            <td>R$ 600,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="order-total">Total: R$ 1.450,00</div>
+            </div>
+        </div>
+
+        <!-- BOTÕES DE AÇÃO -->
+        <div class="action-buttons">
+            <a href="#" class="secondary-btn">Voltar para a Loja</a>
+            <a href="#" class="primary-btn">Ver Mais Pedidos</a>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2023 Veludo & Madeira. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

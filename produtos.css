@@ -1,0 +1,323 @@
+:root {
+    --bege: #F5F1E7;
+    --terracota: rgba(209, 111, 76, 1);
+    --caramelo: #D4A59A;
+    --verde-oliva: #7A6F58;
+    --marrom-escuro: #3D3B30;
+    --marrom-claro: #B7B7A4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.CadeiraLOGO{
+    width: 50px;
+    height: 50px;
+    margin-top: -14%;
+    margin-left: -100%;
+}
+
+.textoVeludoeMadeira{
+    margin-left: -85%;
+    margin-top: -5%;
+} 
+
+body {
+    background-color: var(--bege);
+    color: var(--marrom-escuro);
+}
+
+.btnINICIO{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: -7px;
+    margin-left: 8%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: rgba(122, 140, 110, 1);
+    text-decoration: none;
+   position: relative;
+}
+.btnINICIO:hover{
+    color: rgba(209, 111, 76, 1);
+    transition: 0.5s;
+}
+
+.btnQSOMOS{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top:-2px;
+    margin-left: 2%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: rgba(122, 140, 110, 1);     
+    text-decoration: none;
+position: relative;
+}
+.btnQSOMOS:hover{
+    color:rgba(209, 111, 76, 1);
+    transition: 0.5s;
+}
+
+.btnPRODUTOS{
+    font-size: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: -10px;
+    margin-left: 2%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: rgba(209, 111, 76, 1);
+    text-decoration: none;position: relative;}
+
+
+.btnCADASTRO{ 
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: -2px;
+    margin-left: 2%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color:rgba(122, 140, 110, 1);
+    text-decoration: none;position: relative;}
+.btnCADASTRO:hover{
+    color: rgba(209, 111, 76, 1);
+    transition: 0.5s;}
+
+.btnCONTATO{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: -2px;
+    margin-left: 2%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color:rgba(122, 140, 110, 1);
+    text-decoration: none;position: relative;}
+.btnCONTATO:hover{
+    color: rgba(209, 111, 76, 1);
+    transition: 0.5s;}
+        
+.btnPEDIDOS{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top:-2px;
+    margin-left: 2%;
+    line-height: 24px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    color: rgba(122, 140, 110, 1);
+    text-decoration: none;position: relative;}
+.btnPEDIDOS:hover{
+    color: rgba(209, 111, 76, 1);
+    transition: 0.5s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 1.5rem;
+}
+
+nav ul li a {
+    color: var(--bege);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--caramelo);
+}
+
+.search-container {
+    display: flex;
+    width: 100%;
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.8rem 1rem;
+    border: 2px solid var(--verde-oliva);
+    border-radius: 4px 0 0 4px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.search-button {
+    padding: 0 1.5rem;
+    background-color: var(--terracota);
+    color: white;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: var(--caramelo);
+}
+
+.page-header {
+    text-align: center;
+    padding: 2rem 0;
+    margin-bottom: 1rem;
+}
+
+.page-header h1 {
+    color: var(--verde-oliva);
+    margin-bottom: 0.5rem;
+    font-size: 2.2rem;
+}
+
+.page-header p {
+    color: var(--marrom-claro);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 0 2rem 3rem;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    height: 200px;
+    background-color: var(--bege);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--marrom-escuro);
+}
+
+.product-description {
+    font-size: 0.9rem;
+    color: var(--marrom-claro);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--terracota);
+}
+
+.add-to-cart {
+    background-color: var(--verde-oliva);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: var(--marrom-escuro);
+}
+
+.search-results-count {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--verde-oliva);
+}
+
+.no-results {
+    text-align: center;
+    padding: 2rem;
+    color: var(--marrom-claro);
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+
+    .search-container {
+        margin: 1rem auto;
+    }
+
+    .products-grid {
+        padding: 0 1rem 2rem;
+    }
+}

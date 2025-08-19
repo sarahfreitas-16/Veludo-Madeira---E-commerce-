@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="produtos.css">
+    <title>Veludo & Madeira - Produtos</title>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <img src="poltrona.png"  class="CadeiraLOGO">
+            <div class="textoVeludoeMadeira"><img src="VM.png" ></div>   
+            <a href="index.html" class="btnINICIO">Inicio</a>
+            <a href="quemSomos.html" class="btnQSOMOS">Nossa História</a>
+            <a href="produto.html" class="btnPRODUTOS">Produtos</a>
+            <a href="cadastro.html" class="btnCADASTRO">Cadstre-se</a>
+            <a href="contato.html" class="btnCONTATO">Entre em contato</a>
+            <a href="pedido.html" class="btnPEDIDOS">Pedidos</a>
+        </div>
+    </header>
+
+    <!-- Página de Produtos -->
+    <div id="products-page" class="page-container active-page">
+        <div class="page-header">
+            <h1>Nossos Móveis</h1>
+            <p>Explore nossa coleção de móveis rústicos, modernos e clássicos para transformar sua casa.</p>
+        </div>
+
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Busque por nome ou tipo de móvel..." id="search-input">
+            <button class="search-button" id="search-btn">Buscar</button>
+        </div>
+
+        <div class="products-grid" id="products-list">
+            <!-- Produto 1 -->
+            <div class="product-card" data-name="mesa rustica" data-category="mesas">
+                <div class="product-image">
+                    <img src="MesaRústic.webp" alt="Mesa de madeira rústica">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Mesa de Madeira Rústica</div>
+                    <div class="product-description">Uma mesa feita de madeira de reflorestamento, perfeita para jantares em família.</div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 1.200,00</div>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Produto 2 -->
+            <div class="product-card" data-name="cadeira moderna" data-category="cadeiras">
+                <div class="product-image">
+                    <img src="Cadeira Moderna.webp" alt="Cadeira Moderna">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Cadeira Moderna</div>
+                    <div class="product-description">Cadeira com design contemporâneo, ideal para qualquer ambiente.</div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 450,00</div>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Produto 3 -->
+            <div class="product-card" data-name="estante classica" data-category="estantes">
+                <div class="product-image">
+                    <img src="EstanteClássica.jpg" alt="Estante Clássica">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Estante Clássica</div>
+                    <div class="product-description">Estante de madeira escura, perfeita para livros e decoração.</div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 800,00</div>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Produto 4 -->
+            <div class="product-card" data-name="sofá retrô" data-category="sofas">
+                <div class="product-image">
+                    <img src="SofáRetro.webp" alt="Sofá Retrô em Veludo">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Sofá Retrô em Veludo</div>
+                    <div class="product-description">Sofá confortável com tecido em veludo e estrutura de madeira maciça.</div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 2.500,00</div>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Produto 5 -->
+            <div class="product-card" data-name="aparador vintage" data-category="aparadores">
+                <div class="product-image">
+                    <img src="AparadorVintage.avif" alt="Aparador Vintage">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Aparador Vintage</div>
+                    <div class="product-description">Peça única com detalhes em madeira trabalhada e pés torneados.</div>
+                    <div class="product-footer">
+                        <div class="product-price">R$ 1.350,00</div>
+                        <button class="add-to-cart">Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Página de Busca -->
+    <div id="search-page" class="page-container">
+        <div class="page-header">
+            <h1>Resultados da Busca</h1>
+            <p>Veja os produtos encontrados para sua busca.</p>
+        </div>
+
+        <div class="search-results-count" id="results-count">
+            <p>Digite um termo na busca para encontrar produtos</p>
+        </div>
+
+        <div class="products-grid" id="search-results">
+            <!-- Resultados da busca serão exibidos aqui -->
+        </div>
+    </div>
+</body>
+</html>
